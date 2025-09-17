@@ -1,0 +1,62 @@
+body {
+  margin:16rem;
+  font-family: 'Segoe UI', sans-serif;
+  background: rgb(205, 195, 244);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+#display2{
+  position: fixed; 
+  top:14rem;       
+  left:34%;       
+  width: 27rem;    
+  padding: 10px;   
+  font-size: 18px;
+   box-shadow: 0 0 10px rgb(139, 2, 27);
+}
+label{
+   position: fixed; 
+  top:8rem;       
+  left:39%;       
+  width: 27rem;    
+  padding: 10px;   
+  font-size: 28px;
+ font-style: italic;
+}
+.keyboard {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 1040px;
+}
+
+.row {
+  display: flex;
+  gap: 5px;
+}
+
+button {
+  height: 50px;
+  font-size: 16px;
+  font-weight: bold;
+  background: lightgray;
+  border: 1px solid grey;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgb(69, 4, 36);
+
+  
+  flex: 1;
+}
+.esc          { flex: 1; }
+.backspace    { flex: 2; }
+.tab          { flex: 2; }
+.caps         { flex: 2; }
+.enter        { flex: 2; }
+.shift-left   { flex: 2; }
+.shift-right  { flex: 4; }
+.space        { flex: 6; }
+.ctrl         { flex: 2; }
+.alt          { flex: 2; }
+.win          { flex: 1; }
